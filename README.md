@@ -30,3 +30,4 @@ kocotree skills 合集
 | [multi-platform-source-pack-audit](skills/multi-platform-source-pack-audit/) | 多平台处理前质检视觉部服装及配饰原始数据包 | 逐目录、逐文件、逐图片检查并生成带证据的飞书错误清单 |  | 鸭腿开发 |
 | [multi-platform-optimizer](skills/multi-platform-optimizer/) | 优化商品图片包中的主图、详情页和 SKU，生成多平台优化包 | 支持完整数据包、单独类别及局部改款详情处理，统一输出 JPG 并压缩至每张 500KB 以内 |  | 青提开发 |
 | [kocotree-store-page-excel](skills/kocotree-store-page-excel/) | 整理店铺页面 Excel，补全图片路径、品名短卖点及海报和专区文案 | 原位更新工作簿，保留原布局、工作表显隐及已有卖点，支持 WPS 样式复核 |  | 青提开发 |
+| [best-e-comm](skills/best-e-comm/) | 把一件电商的活（选品报告、经营周报、千川或抖音小红书素材、详情页、话术、流程方案）做到超过同类最好：先找真实外部基线，按成交和退款定完成标准，交付前过顶级打磨四问，逐维如实对比哪维超过、哪维没超过 | 0.1.1；点名才用，Codex 里说 `$best-e-comm 把……做到最好` |  | 基于张栖铭的 [best](https://github.com/app0922121/best-skill) |
